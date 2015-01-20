@@ -15,7 +15,7 @@ In order to use BlinkStick with Android device you will need:
 
 You can clone the library as a git submodule or download [full source code](https://github.com/arvydas/blinkstick-android/archive/master.zip).
 
-# Quick start guide to using the library
+# Quick start guide for using the library
 
 Add reference to the library in your IDE. Use the code sample below to integrate BlinkStick with your Android application.
 
