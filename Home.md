@@ -2,13 +2,22 @@ Welcome to the BlinkStick for Android wiki!
 
 This is an official implementation of BlinkStick API for Android devices running Android 4.0 and later version.
 
+# Hardware requirements
+
+In order to use BlinkStick with Android device you will need:
+
+* Device running Android 4.0 or later
+* Device must support [USB OTG](http://en.wikipedia.org/wiki/USB_On-The-Go), for example Google Nexus 7
+* USB OTG cable
+* Any [BlinkStick](http://www.blinkstick.com) device
+
 # Downloading Library
 
 You can clone the library as a git submodule or download [full source code](https://github.com/arvydas/blinkstick-android/archive/master.zip).
 
 # Quick start guide to using the library
 
-Add reference to the library in your IDE.
+Add reference to the library in your IDE. Use the code sample below to integrate BlinkStick with your Android application.
 
 ```java
 import com.agileinnovative.blinkstick.BlinkStick;
